@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="mediaquaries.css">
+</head>
+<body>
+    <!-- Nav-section -->
+    <nav id="desktop-nav">
+        <div class="logo">MJAY</div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>   
+        </div>
+    </nav>
+
+    <nav id="hamburger-nav">
+        <div class="logo">MJAY</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            </div>
+        </div>
+    </nav>
+    <!-- End-of-nav -->
+
+    <!-- Profile -->
+    <section id="profile">
+        <div class="section__pic-container">
+             <img src="Images/Snapchat-1548454543~2.jpg" alt="" class="pic1">
+        </div>
+        <div class="section__text">
+             <p class="section__text__p1">Hello, I'm</p>
+             <h1 class="title">Mujahid Oyelese</h1>
+             <p class="section__text__p2">Front-End Developer</p>
+              <div class="btn-container">
+                <button class="btn btn-color-1" onclick="window.open('')">Download CV</button>
+                <button class="btn btn-color-2" onclick="location.href='./#contact'">Contact Info</button>
+              </div>
+              <div class="socials-container">
+                 <img src="Images/3228550_app_b_w_linkedin_logo_media_icon.png" alt="" class="icon" 
+                 onclick="location.href='https://www.linkedin.com/in/mujahid-oyelese-4597522a7/' ">
+                 <img src="Images/211904_social_github_icon.png" alt="" class="icon"
+                  onclick="location.href='https://github.com/M-J-A-Y' ">
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <p class="section__text__p3">Get To Know More</p>
+        <h1 class="title">About Me</h1>
+        <div class="section-container">
+            <div class="section__pic-container">
+                <img src="Images/Snapchat-233316294.jpg" alt="" class="about-pic">
+            </div>
+            <div class="about-details-container">
+                <div class="about-containers">
+                    <div class="details-container">
+                        <img src="Images/4265038_badge_guarantee_quality_ribbon_warranty_icon.png"
+                         alt="" class="icon">
+                         <h3>Experience</h3>
+                         <p>5+ months <br>Front-End Development</p>
+                    </div>
+                    <div class="details-container">
+                         <img src="Images/9036006_school_sharp_icon.png"
+                         alt="" class="icon">
+                         <h3>Education</h3>
+                         <p>ND. Computer Science <br></p>
+                    </div>
+                </div>
+                <div class="text-container">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus adipisci veritatis,
+                       nulla sed officia eum blanditiis quibusdam atque eius tempore nam dolorum
+                       tenetur fugit laudantium sit culpa quo aliquid ipsum vero nihil soluta enim
+                       cumque magnam veniam. Repudiandae, ipsam! Necessitatibus qui consequuntur ipsum. 
+                       Ipsam quia quos odit non, aliquam reprehenderit.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <img src="Images/1110972_arrow_double_down_essential_set_icon.png" alt="icon" class="icon arrow"
+         onclick="location.href='./#experience'">
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+         <p class="section__text__p3">Explore My</p>
+         <h1 class="title1">Experience</h1>
+         <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Front-End Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="Images/9034881_checkmark_circle_icon.png" alt="" class="icon1">
+                            <div>
+                                <h3>HTML</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="Images/9034881_checkmark_circle_icon.png" alt="" class="icon1">
+                            <div>
+                                <h3>CSS</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="Images/9034881_checkmark_circle_icon.png" alt="" class="icon1">
+                            <div>
+                                <h3>Java Script</h3>
+                                <p>Basic</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="Images/9034881_checkmark_circle_icon.png" alt="" class="icon1">
+                            <div>
+                                <h3>React</h3>
+                                <p>Basic</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="Images/9034881_checkmark_circle_icon.png" alt="" class="icon1">
+                            <div>
+                                <h3>Git & Git-Hub</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="Images/9034881_checkmark_circle_icon.png" alt="" class="icon1">
+                            <div>
+                                <h3>UI/UX</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Front-End Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="Images/9034881_checkmark_circle_icon.png" alt="" class="icon1">
+                            <div>
+                                <h3>React Native</h3>
+                                <p>Basic</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="Images/9034881_checkmark_circle_icon.png" alt="" class="icon1">
+                            <div>
+                                <h3>Flutter</h3>
+                                <p>Basic</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="Images/9034881_checkmark_circle_icon.png" alt="" class="icon1">
+                            <div>
+                                <h3>TailWind CSS</h3>
+                                <p>Basic</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="Images/9034881_checkmark_circle_icon.png" alt="" class="icon1">
+                            <div>
+                                <h3>Node Js</h3>
+                                <p>Basic</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+         </div>
+          <img src="Images/1110972_arrow_double_down_essential_set_icon.png" alt="icon" class="icon arrow"
+         onclick="location.href='./#projects'">
+    </section>
+
+    <!-- Projects -->
+     <section id="projects">
+         <p id="section__text__p3">Browse My Recent</p>
+         <h1 class="title">Projects</h1>
+     </section>
+
+    <script src="script.js"></script>
+</body> 
+</html>
